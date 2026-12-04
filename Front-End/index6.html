@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="PT-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários Parte 2</title>
+</head>
+<body>
+    <form action ="index.js" method="post">
+        <p>Quais IAs são Tsunderes?</p><!--Seleciona várias opçôes-->
+        <label>
+            <input type="checkbox" name="Inteligencia Artificial" value="html">Chat GPt</label>
+            <input type="checkbox" name="Inteligencia Artificial" value="html">Gemini</label>
+            <input type="checkbox" name="Inteligencia Artificial" value="html">Eu</label>
+
+            <p>Turno de Preferência:</p><!--Seleciona apenas uma opção-->
+            <label><input type="radio" name="turno" valor="matituno">Matituno</label>
+            <label><input type="radio" name="turno" valor="Vespertino">Vespertino</label>
+            <label><input type="radio" name="turno" valor="Noturno">Noturno</label>
+            <br>
+            <label for="curso">Cursos</label><!--Lista de Seleção-->
+            <select id="curso" name="curso">
+                <option value="">Selecione...</option>
+                <option value="INfromatica">Informática para Internet</option>
+                <option value="desenvolvimento">Dessenvolvimento de Sistemas</option>
+                <optgroup label="Gestão">
+                    <option value="adm">Administração</option>
+                    <option value="contabeis">Ciências Contábeis</option>
+                </optgroup>
+            </select>
+            <br>
+            <label for="cidade">Cidade</label><!--Sugestão de Preenchimento-->
+            <input list="cidades" id="cidade" name="cidade">
+            <datalist id="cidades">
+                <option value="Chapecó">
+                <option value="Florianópolis">
+                <option value="Joinville">
+            </datalist>
+            <br>
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" cols="40" minlenght="3" maxlength="500"></textarea>
+            <label for="cep">CEP</label>
+            <input type="text" id="cep" name="cep" pattern="[0-9]{5}-[0-9]{3}" placeholder="00000-000" title="Formato: 00000-000" required>
+            <hr>
+            <p>
+            <label for="nomeCompleto">NomeCompleto</label>
+            <input type="text" id="NomeCompleto" name="nome" autofocus>
+            </p>
+            <p>
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email">
+            </p>
+            <p>
+            <label for="leitura">Somente leitura</label>
+            <input type="text" id="leitura" name="leitura" readonly>
+            </p>
+            <p>
+            <label for="desabilitado">Desabilitado</label>
+            <input type="text" id="desabilitadp" name="leitura" disabled>
+            </p>
+    </form>
+</body>
+</html>
